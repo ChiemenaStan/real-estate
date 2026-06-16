@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Real estate</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="nav-bar">
+        <div class="logo">Luxury Home</div>
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Properties</a></li>
+          <li><a href="#">Agents</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+          <i class="fas fa-search"></i>
+
+          <button class="list-btn">List Property</button>
+
+          <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="overlay"></div>
+
+      <div class="hero-content">
+        <h1>Find Your Dream Home Today</h1>
+
+        <p>
+          Discover luxury properties, apartments, and investment opportunities
+          across the country.
+        </p>
+      </div>
+
+      <div class="search-box">
+        <div class="search-grid">
+          <div class="input-box">
+            <label>Location</label>
+            <input type="text" placeholder="Enter city or area" />
+          </div>
+
+          <div class="input-box">
+            <label>Property Type</label>
+            <select>
+              <option>Apartment</option>
+              <option>House</option>
+              <option>Villa</option>
+              <option>Office</option>
+            </select>
+          </div>
+
+          <div class="input-box">
+            <label>Price Range</label>
+            <select>
+              <option>#50k - #100k</option>
+              <option>#100k - #500k</option>
+              <option>#500k - #1M</option>
+              <option>#1M+</option>
+            </select>
+          </div>
+
+          <div class="input-box">
+            <label>Bedrooms</label>
+            <select>
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4+</option>
+            </select>
+          </div>
+
+          <button class="search-btn">
+            <i class="fas fa-search"></i> Search
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="featured-properties">
+      <div class="section-title">
+        <h2>Featured Properties</h2>
+        <p>
+          Discover our handpicked luxury homes and investment opportunities.
+        </p>
+      </div>
+
+      <div class="properties-grid">
+        <!-- Property 1 -->
+        <div class="property-card">
+          <div class="property-image">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0t4L3hd-3uBdqZBH52J6I0_hQsvPrCbOIwshMoGaB-w&s=10"
+              alt=""
+            />
+            <i class="fa-regular fa-heart heart-icon"></i>
+          </div>
+
+          <div class="property-info">
+            <h3>Modern Luxury Villa</h3>
+
+            <p class="location">
+              <i class="fas fa-location-dot"></i>
+              Lagos, Nigeria
+            </p>
+
+            <h4>#850,000,000</h4>
+
+            <div class="property-details">
+              <span>4 Beds</span>
+              <span>3 Baths</span>
+              <span>3500 sqft</span>
+            </div>
+
+            <button class="details-btn">View Details</button>
+          </div>
+        </div>
+
+        <!-- Property 2 -->
+        <div class="property-card">
+          <div class="property-image">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4w4jbOQaiMOjiqHyvwv4vLDMs4otFtQ5egRB7uQsaxA&s=10"
+              alt=""
+            />
+            <i class="fa-regular fa-heart heart-icon"></i>
+          </div>
+
+          <div class="property-info">
+            <h3>Beachfront Mansion</h3>
+
+            <p class="location">
+              <i class="fas fa-location-dot"></i>
+              Victoria Island
+            </p>
+
+            <h4>#600,00,000</h4>
+
+            <div class="property-details">
+              <span>6 Beds</span>
+              <span>5 Baths</span>
+              <span>5000 sqft</span>
+            </div>
+
+            <button class="details-btn">View Details</button>
+          </div>
+        </div>
+
+        <!-- Property 3 -->
+        <div class="property-card">
+          <div class="property-image">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcLKoyQ5UCuwxDZ4gaC9AUVtmwNENt5WUC2R-gmNLhuQ&s=10"
+              alt=""
+            />
+            <i class="fa-regular fa-heart heart-icon"></i>
+          </div>
+
+          <div class="property-info">
+            <h3>Executive Apartment</h3>
+
+            <p class="location">
+              <i class="fas fa-location-dot"></i>
+              Abuja
+            </p>
+
+            <h4>#450,000,000</h4>
+
+            <div class="property-details">
+              <span>3 Beds</span>
+              <span>2 Baths</span>
+              <span>2200 sqft</span>
+            </div>
+
+            <button class="details-btn">View Details</button>
+          </div>
+        </div>
+
+        <!-- Property 4 -->
+        <div class="property-card">
+          <div class="property-image">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGr8hajj-4BV6Mz2pMH39wxcG3ymEuknxuVr0nYb1mZw&s=10"
+              alt=""
+            />
+            <i class="fa-regular fa-heart heart-icon"></i>
+          </div>
+
+          <div class="property-info">
+            <h3>Smart Home Residence</h3>
+
+            <p class="location">
+              <i class="fas fa-location-dot"></i>
+              Port Harcourt
+            </p>
+
+            <h4>#290,000,000</h4>
+
+            <div class="property-details">
+              <span>5 Beds</span>
+              <span>4 Baths</span>
+              <span>4100 sqft</span>
+            </div>
+
+            <button class="details-btn">View Details</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-choose-us">
+      <div class="section-title">
+        <h2>Why Choose Us</h2>
+        <p>
+          We provide premium real estate services with transparency, trust and
+          professionalism.
+        </p>
+      </div>
+
+      <div class="features-container">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-user-check"></i>
+          </div>
+
+          <h3>Trusted Agents</h3>
+
+          <p>Work with experienced and verified real estate professionals.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-house-circle-check"></i>
+          </div>
+
+          <h3>Verified Listings</h3>
+
+          <p>Every property is carefully checked before being published.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-tags"></i>
+          </div>
+
+          <h3>Best Prices</h3>
+
+          <p>
+            Competitive market pricing and excellent investment opportunities.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-bolt"></i>
+          </div>
+
+          <h3>Fast Transactions</h3>
+
+          <p>Quick documentation and smooth property acquisition process.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="agents">
+      <div class="section-title">
+        <h2>Meet Our Agents</h2>
+        <p>
+          Our professional agents are ready to help you find your dream
+          property.
+        </p>
+      </div>
+
+      <div class="agents-container">
+        <!-- Agent 1 -->
+        <div class="agent-card">
+          <div class="agent-image">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ3HkM-i2TyV2addPR9G0Iogn6Vdb5yALRQwpljNEO0w&s=10"
+              alt="Agent"
+            />
+          </div>
+
+          <div class="agent-info">
+            <h3>Sarah Johnson</h3>
+
+            <p class="position">Senior Property Consultant</p>
+
+            <p class="contact">📞 +234 801 234 5678</p>
+
+            <p class="contact">✉️ sarah@luxuryestates.com</p>
+
+            <div class="social-icons">
+              <a href="#">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+
+              <a href="#">
+                <i class="fab fa-instagram"></i>
+              </a>
+
+              <a href="#">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Agent 2 -->
+
+        <div class="agent-card">
+          <div class="agent-image">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0dKmAg1L0D9s7sO-eiCe5Oz1gbwI64MTXw6p-uALBrg&s=10"
+              alt="Agent"
+            />
+          </div>
+
+          <div class="agent-info">
+            <h3>Michael Brown</h3>
+
+            <p class="position">Luxury Property Specialist</p>
+
+            <p class="contact">📞 +234 802 111 2233</p>
+
+            <p class="contact">✉️ michael@luxuryestates.com</p>
+
+            <div class="social-icons">
+              <a href="#">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+
+              <a href="#">
+                <i class="fab fa-instagram"></i>
+              </a>
+
+              <a href="#">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Agent 3 -->
+
+        <div class="agent-card">
+          <div class="agent-image">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1JUUgjucKIHw5ATD788OLzTarRpNciei4S_qm5PAqRQ&s=10"
+              alt="Agent"
+            />
+          </div>
+
+          <div class="agent-info">
+            <h3>Jessica Wilson</h3>
+
+            <p class="position">Real Estate Advisor</p>
+
+            <p class="contact">📞 +234 803 456 7890</p>
+
+            <p class="contact">✉️ jessica@luxuryestates.com</p>
+
+            <div class="social-icons">
+              <a href="#">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+
+              <a href="#">
+                <i class="fab fa-instagram"></i>
+              </a>
+
+              <a href="#">
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="section-title">
+        <h2>What Our Clients Say</h2>
+
+        <p>
+          Hear from homeowners and investors who trusted Luxury Estates to find
+          the perfect property.
+        </p>
+      </div>
+
+      <div class="testimonials-container">
+        <!-- Testimonial 1 -->
+
+        <div class="testimonial-card">
+          <div class="quote-icon">
+            <i class="fas fa-quote-right"></i>
+          </div>
+          <div class="client-profile">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_jjQFDFemT_WLg1Dj3xAoGyKVcW7uKTEfoicC2KoENw&s=10"
+              alt="Client"
+            />
+
+            <div>
+              <h3>David Johnson</h3>
+              <span>Property Investor</span>
+            </div>
+          </div>
+
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+
+          <p>
+            Luxury home made the entire process smooth and stress-free. Their
+            team helped me secure an excellent investment property.
+          </p>
+        </div>
+
+        <!-- Testimonial 2 -->
+
+        <div class="testimonial-card">
+          <div class="quote-icon">
+            <i class="fas fa-quote-right"></i>
+          </div>
+          <div class="client-profile">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiTRYX2trsKGdAqGVfspypxxdTf2RyZNh1GV3HvCOjyA&s"
+              alt="Client"
+            />
+
+            <div>
+              <h3>Amanda Smith</h3>
+              <span>Home Buyer</span>
+            </div>
+          </div>
+
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+
+          <p>
+            I found my dream home within weeks. The agents were professional and
+            always available to answer questions.
+          </p>
+        </div>
+
+        <!-- Testimonial 3 -->
+
+        <div class="testimonial-card">
+          <div class="quote-icon">
+            <i class="fas fa-quote-right"></i>
+          </div>
+          <div class="client-profile">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAKHtWRZ-oMmRjuLTaFWr9fbgKgch4LwMGuMDNmu2mPw&s=10"
+              alt="Client"
+            />
+
+            <div>
+              <h3>Michael Roberts</h3>
+              <span>Business Owner</span>
+            </div>
+          </div>
+
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+
+          <p>
+            Their verified listings saved me time and helped me purchase
+            commercial property with complete confidence.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div class="section-title">
+        <h2>Contact an Agent</h2>
+
+        <p>
+          Interested in a property? Send us an inquiry and one of our agents
+          will contact you.
+        </p>
+      </div>
+
+      <div class="contact-container">
+        <form id="contact-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" id="name" placeholder="Enter your name" />
+            </div>
+
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" id="email" placeholder="Enter your email" />
+            </div>
+
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input
+                type="tel"
+                id="phone"
+                placeholder="Enter your phone number"
+              />
+            </div>
+
+            <div class="form-group">
+              <label>Property Interest</label>
+              <input type="text" id="property" placeholder="Property name" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Message</label>
+
+            <textarea
+              id="message"
+              rows="6"
+              placeholder="Write your message..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Send Inquiry</button>
+
+          <p id="form-message"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Company Info -->
+
+        <div class="footer-column">
+          <h3>Luxury Estates</h3>
+
+          <p>
+            Helping clients discover premium properties and investment
+            opportunities across the country.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Properties</a></li>
+            <li><a href="#">Agents</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Details -->
+
+        <div class="footer-column">
+          <h3>Contact Us</h3>
+
+          <p>📍 Lagos, Nigeria</p>
+
+          <p>📞 +234 801 234 5678</p>
+
+          <p>✉️ info@luxuryestates.com</p>
+        </div>
+
+        <!-- Newsletter -->
+
+        <div class="footer-column">
+          <h3>Newsletter</h3>
+
+          <p>Subscribe for property updates.</p>
+
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" />
+
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Social Icons -->
+
+      <div class="footer-socials">
+        <a href="#">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+
+        <a href="#">
+          <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="#">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+
+        <a href="#">
+          <i class="fab fa-x-twitter"></i>
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Luxury Estates. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="JS/script.js"></script>
+  </body>
+</html>
