@@ -678,6 +678,169 @@ ul {
   color: #888;
 }
 
+.property-hero {
+  background-color: red;
+  height: 70vh;
+  position: relative;
+}
+
+.property-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.property-overlay {
+  background: rgba(0, 0, 0, 0.5);
+  position: absolute;
+  bottom: 40px;
+  left: 8%;
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(15px);
+}
+
+.gallery-section {
+  padding: 80px 5%;
+}
+
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+#gallery-image {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+#prev-btn,
+#next-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(71, 94, 156, 0.205);
+  backdrop-filter: blur(10px);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  padding: 15px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+#prev-btn {
+  left: 20px;
+}
+
+#next-btn {
+  right: 20px;
+}
+
+.property-description {
+  padding: 50px 8%;
+  line-height: 1.8;
+}
+
+.property-description h2 {
+  color: gold;
+  margin-bottom: 20px;
+}
+
+.specifications {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 50px 8%;
+}
+
+.specifications div {
+  background: #151515;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.specifications i {
+  font-size: 2rem;
+  color: gold;
+}
+
+.amenities {
+  padding: 50px 8%;
+}
+
+.amenities h2 {
+  color: gold;
+}
+
+.amenities li {
+  margin: 15px 0;
+  color: #ccc;
+}
+
+.agent-details {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 50px 8%;
+}
+
+.agent-details img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.agent-details button {
+  background: gold;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.mortgage-section {
+  padding: 100px 8%;
+}
+
+.mortgage-container {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.mortgage-container input {
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #1a1a1a;
+  color: white;
+}
+
+#calculate-btn {
+  padding: 15px;
+  background: gold;
+  color: black;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#monthly-payment {
+  text-align: center;
+  margin-top: 20px;
+  color: gold;
+}
+
 @media (max-width: 768px) {
   .menu-toggle {
     display: block;
@@ -725,5 +888,21 @@ ul {
 
   .footer-container {
     grid-template-columns: 1fr;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .agent-details {
+    flex-direction: column;
+
+    text-align: center;
+  }
+
+  .property-overlay {
+    left: 20px;
+
+    right: 20px;
   }
 }

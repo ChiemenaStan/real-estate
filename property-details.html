@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Property Details | Luxury Estates</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">Luxury Home</div>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+
+          <li><a href="#">Properties</a></li>
+
+          <li><a href="#">Agents</a></li>
+
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+
+      <section class="property-hero">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0t4L3hd-3uBdqZBH52J6I0_hQsvPrCbOIwshMoGaB-w&s=10"
+          id="property-image"
+          alt="Luxury Home"
+        />
+
+        <div class="property-overlay">
+          <h1 id="property-title">Modern Luxury Villa</h1>
+
+          <p id="location">Lagos, Nigeria</p>
+
+          <h2 id="property-price">#850,000,00</h2>
+        </div>
+      </section>
+      <section class="gallery-section">
+        <div class="gallery-container">
+          <button id="prev-btn">❮</button>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcnlLFCTedZbX_SWPZqm0K-h3-NDfPINpW-xYDvEmoiw&s=10"
+            id="gallery-image"
+          />
+
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqqgsTcw6A2A4ssDMTAiSR6fdL9MjIHWmoNR2hwg_SVQ&s=10"
+            id="gallery-image"
+          />
+
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgCGsundPrKB8R9u6ZBb_tRfp9aTrvd2acRvZOesjxhA&s=10"
+            id="gallery-image"
+          />
+
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3Kk9eU9vAZl4qLTyYePUJ8AaiHoJ_f3TiZOd6fjh0bg&s=10"
+            id="gallery-image"
+          />
+
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgCGsundPrKB8R9u6ZBb_tRfp9aTrvd2acRvZOesjxhA&s=10"
+            id="gallery-image"
+          />
+
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgCGsundPrKB8R9u6ZBb_tRfp9aTrvd2acRvZOesjxhA&s=10"
+            id="gallery-image"
+          />
+
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3Kk9eU9vAZl4qLTyYePUJ8AaiHoJ_f3TiZOd6fjh0bg&s=10"
+            id="gallery-image"
+          />
+
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgCGsundPrKB8R9u6ZBb_tRfp9aTrvd2acRvZOesjxhA&s=10"
+            id="gallery-image"
+          />
+
+          <button id="next-btn">❯</button>
+        </div>
+      </section>
+
+      <section class="property-description">
+        <h2>About This Property</h2>
+
+        <p id="property-description">
+          This modern luxury villa offers premium living spaces, smart home
+          technology and breathtaking views. Designed for comfort and elegance,
+          this property is perfect for families and investors.
+        </p>
+      </section>
+
+      <section class="specifications">
+        <div>
+          <i class="fas fa-bed"></i>
+
+          <h3 id="bedrooms">4 Bedrooms</h3>
+        </div>
+
+        <div>
+          <i class="fas fa-bath"></i>
+
+          <h3 id="bathrooms">3 Bathrooms</h3>
+        </div>
+
+        <div>
+          <i class="fas fa-ruler"></i>
+
+          <h3 id="property-size">3500 sqft</h3>
+        </div>
+
+        <div>
+          <i class="fas fa-car"></i>
+
+          <h3>2 Parking</h3>
+        </div>
+      </section>
+
+      <section class="amenities">
+        <h2>Amenities</h2>
+
+        <ul>
+          <li>Swimming Pool</li>
+
+          <li>Gym</li>
+
+          <li>Security</li>
+
+          <li>Smart Home System</li>
+
+          <li>Garden</li>
+        </ul>
+      </section>
+
+      <section class="mortgage-section">
+        <h2>Mortgage Calculator</h2>
+
+        <div class="mortgage-container">
+          <input
+            type="number"
+            id="property-price"
+            placeholder="Property Price"
+          />
+
+          <input type="number" id="down-payment" placeholder="Down Payment" />
+
+          <input
+            type="number"
+            id="interest-rate"
+            placeholder="Interest Rate (%)"
+          />
+
+          <input
+            type="number"
+            id="loan-years"
+            placeholder="Loan Duration (Years)"
+          />
+
+          <button id="calculate-btn">Calculate Mortgage</button>
+
+          <h3 id="monthly-payment"></h3>
+        </div>
+      </section>
+
+      <section class="agent-details">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ3HkM-i2TyV2addPR9G0Iogn6Vdb5yALRQwpljNEO0w&s=10"
+        />
+
+        <div>
+          <h2>Sarah Johnson</h2>
+
+          <p>Senior Property Consultant</p>
+
+          <p>📞 +2348012345678</p>
+
+          <button>Schedule Viewing</button>
+        </div>
+      </section>
+    </header>
+
+    <script src="JS/scriptss.js"></script>
+  </body>
+</html>
